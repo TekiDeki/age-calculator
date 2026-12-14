@@ -4,7 +4,7 @@ Calculate your age from birth date - no upload, no server.
 
 Or visit the live version: https://tekideki.github.io/age-calculator/
 
-Source: https://github.com/TekiDeki/Age-Calculator
+Source: https://github.com/TekiDeki/age-calculator
 
 ## Features
 
